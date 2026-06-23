@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<!-- Importing a bold, cinematic font from Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #ffffff; /* Changed background to solid white */
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Pushes the ticker to the bottom */
+    overflow: hidden;
+}
+
+.ticker {
+    width: 100%;
+    background: linear-gradient(90deg, #0a0a0a, #8b0000, #0a0a0a); /* Kept the dramatic ticker background so text stands out */
+    color: #ffffff;
+    padding: 12px 0;
+    font-size: 20px;
+    font-weight: 900;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    border-top: 2px solid #ff3333;
+    box-shadow: 0 -10px 30px rgba(139, 0, 0, 0.2); /* Softened the glow slightly for the white background */
+    margin-bottom: 10px;
+}
+
+.ticker span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 20s linear infinite;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.9);
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="ticker">
+    <span>
+       ఉపాధ్యాయుడు నేర్చుకోవడం ఆపిన రోజు బోధన బలహీనమవుతుంది;నిరంతరం నేర్చుకునే ఉపాధ్యాయుడే విద్యార్థుల భవిష్యత్తును వెలిగించగలడు
+    </span>
+</div>
+
+</body>
+</html>
